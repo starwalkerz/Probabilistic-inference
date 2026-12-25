@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the repository and acknowledge the research foundations listed in README.md."
+title: "Probabilistic Inference"
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-12-25
